@@ -1,0 +1,14 @@
+{
+    "tests": [
+        {"id": 1, "title": "Test 1", "value": ""},
+        {"id": 2, "title": "Test 2", "value": ""},
+        {
+            "id": 3,
+            "title": "Suite",
+            "value": "",
+            "values": [
+                {"id": 4, "title": "Subtest", "value": ""}
+            ]
+        }
+    ]
+}
